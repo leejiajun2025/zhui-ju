@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:25:17.875Z",
+  "updatedAt": "2026-12-20T09:33:08.126Z",
   "resources": [
     {
       "id": "kankanya",
@@ -10,7 +10,7 @@
       "status": "upstream_reachable",
       "source": "awesome-zhuiju-free",
       "syncStatus": "listed_in_upstream",
-      "lastSyncedAt": "2026-12-19T09:25:17.873Z"
+      "lastSyncedAt": "2026-12-20T09:33:08.125Z"
     },
     {
       "id": "chuangxiang",
@@ -21,7 +21,7 @@
       "status": "upstream_reachable",
       "source": "awesome-zhuiju-free",
       "syncStatus": "listed_in_upstream",
-      "lastSyncedAt": "2026-12-19T09:25:17.874Z"
+      "lastSyncedAt": "2026-12-20T09:33:08.125Z"
     },
     {
       "id": "luoxue",
@@ -32,7 +32,7 @@
       "status": "upstream_reachable",
       "source": "awesome-zhuiju-free",
       "syncStatus": "listed_in_upstream",
-      "lastSyncedAt": "2026-12-19T09:25:17.874Z"
+      "lastSyncedAt": "2026-12-20T09:33:08.125Z"
     },
     {
       "id": "xigua",
@@ -43,7 +43,7 @@
       "status": "upstream_reachable",
       "source": "awesome-zhuiju-free",
       "syncStatus": "listed_in_upstream",
-      "lastSyncedAt": "2026-12-19T09:25:17.874Z"
+      "lastSyncedAt": "2026-12-20T09:33:08.125Z"
     },
     {
       "id": "zip0",
@@ -54,7 +54,7 @@
       "status": "upstream_reachable",
       "source": "awesome-zhuiju-free",
       "syncStatus": "listed_in_upstream",
-      "lastSyncedAt": "2026-12-19T09:25:17.874Z"
+      "lastSyncedAt": "2026-12-20T09:33:08.125Z"
     },
     {
       "id": "jianyun",
@@ -65,7 +65,7 @@
       "status": "upstream_reachable",
       "source": "awesome-zhuiju-free",
       "syncStatus": "listed_in_upstream",
-      "lastSyncedAt": "2026-12-19T09:25:17.874Z"
+      "lastSyncedAt": "2026-12-20T09:33:08.126Z"
     },
     {
       "id": "fandazi",
@@ -76,7 +76,7 @@
       "status": "upstream_reachable",
       "source": "awesome-zhuiju-free",
       "syncStatus": "listed_in_upstream",
-      "lastSyncedAt": "2026-12-19T09:25:17.874Z"
+      "lastSyncedAt": "2026-12-20T09:33:08.126Z"
     },
     {
       "id": "qingkong",
